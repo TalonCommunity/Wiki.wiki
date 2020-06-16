@@ -1,1 +1,1 @@
-Welcome to the Wiki wiki!
+Welcome to the Talon Wiki wiki!
